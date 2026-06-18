@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+pydantic
+sqlalchemy
+pandas
+numpy
+scikit-learn
+xgboost
+openpyxl
+google-generativeai
+reportlab
+python-dotenv
+python-multipart
+python-jose[cryptography]
+passlib
+email-validator
